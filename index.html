@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Corner Restaurant</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+h2{
+    text-align:center;
+    margin-top:40px;
+}
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+.card{
+    background:white;
+    width:300px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.card-content{
+    padding:15px;
+}
+.price{
+    font-size:20px;
+    font-weight:bold;
+    color:#e63946;
+}
+.order-btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+.order-btn:hover{
+    opacity:0.9;
+}
+footer{
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Tasty Corner Restaurant</h1>
+    <p>Burgers • Tacos • Pizza • Desserts • Entrées</p>
+</header>
+
+<h2>Burgers</h2>
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="">
+<div class="card-content">
+<h3>Classic Burger</h3>
+<p>Beef patty, lettuce, tomato, cheese.</p>
+<p class="price">59 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Classic%20Burger%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800" alt="">
+<div class="card-content">
+<h3>Double Cheeseburger</h3>
+<p>Double beef and extra cheese.</p>
+<p class="price">79 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Double%20Cheeseburger%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+</div>
+
+<h2>Tacos</h2>
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?w=800" alt="">
+<div class="card-content">
+<h3>Chicken Taco</h3>
+<p>Grilled chicken with sauce.</p>
+<p class="price">45 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Chicken%20Taco%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?w=800" alt="">
+<div class="card-content">
+<h3>Beef Taco</h3>
+<p>Seasoned beef and vegetables.</p>
+<p class="price">49 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Beef%20Taco%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+</div>
+
+<h2>Pizza</h2>
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="">
+<div class="card-content">
+<h3>Margherita Pizza</h3>
+<p>Tomato sauce and mozzarella.</p>
+<p class="price">85 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Margherita%20Pizza%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800" alt="">
+<div class="card-content">
+<h3>Pepperoni Pizza</h3>
+<p>Pepperoni and mozzarella.</p>
+<p class="price">95 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Pepperoni%20Pizza%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+</div>
+
+<h2>Desserts</h2>
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" alt="">
+<div class="card-content">
+<h3>Chocolate Cake</h3>
+<p>Rich chocolate dessert.</p>
+<p class="price">35 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Chocolate%20Cake%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800" alt="">
+<div class="card-content">
+<h3>Ice Cream</h3>
+<p>Vanilla and chocolate flavors.</p>
+<p class="price">25 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Ice%20Cream%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+</div>
+
+<h2>Entrées</h2>
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800" alt="">
+<div class="card-content">
+<h3>Caesar Salad</h3>
+<p>Fresh salad with dressing.</p>
+<p class="price">40 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Caesar%20Salad%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=800" alt="">
+<div class="card-content">
+<h3>Chicken Wings</h3>
+<p>Crispy spicy wings.</p>
+<p class="price">55 MAD</p>
+<a class="order-btn"
+href="https://wa.me/212666834071?text=Order:%20Chicken%20Wings%20x1"
+target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+    © 2026 Tasty Corner Restaurant
+</footer>
+
+</body>
+</html>
